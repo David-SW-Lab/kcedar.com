@@ -9,7 +9,7 @@
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#0b0f10">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="style.css?v=1">
+<link rel="stylesheet" href="style.css?v=2">
 <script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
 </head>
 <body>
@@ -19,7 +19,7 @@
 
 <header>
   <a class="logo" href="#top">K-CEDAR</a>
-  <nav><a href="#string">스트링</a><a href="#factory">공정</a><a href="#break">차이</a><a href="#products">제품</a><a class="call" href="#contact">문의</a></nav>
+  <nav><a href="products.html">제품</a><a href="company.html">회사</a><a href="index.html#factory">공정</a><a href="company.html#contact">문의</a></nav>
 </header>
 
 <main id="top">
@@ -102,7 +102,7 @@
   <div class="step"><div class="txt">
     <h2>다시, 한 자루로</h2>
     <p>원료에서 릴까지, 릴에서 라켓까지. 한 줄을 끝까지 만드는 회사의 스트링입니다.</p>
-    <p><a class="btn" href="#products">제품 보기</a></p>
+    <p><a class="btn" href="products.html">제품 보기</a> <a class="btn line" href="company.html">회사 보기</a></p>
   </div></div>
 </section>
 
@@ -110,28 +110,28 @@
 <section class="band proof">
   <h2>숫자로 보는 케이세다</h2>
   <div class="nums">
-    <div><b>1974</b><span>스트링 생산을 시작한 해</span></div>
+    <div><b>1974</b><span>제품 생산을 시작한 해</span></div>
     <div><b>20<small>개국+</small></b><span>수출하는 나라</span></div>
     <div><b>4<small>종목</small></b><span>테니스, 배드민턴, 스쿼시, 소프트테니스</span></div>
   </div>
   <div id="rankings"></div>
-  <figure><blockquote>높은 텐션 유지력과 내구성을 가지고 있다.</blockquote><figcaption>BLADE M-1 소개, <a href="https://www.tennis.co.kr/news/articleView.html?idxno=32134">테니스코리아</a></figcaption></figure>
+  <p class="press">블레이드 M-1 Pro는 홀드감, 스피드, 파워의 균형이 좋아 초보자부터 시니어까지 두루 맞는 줄로 소개됐습니다.<small><a href="https://www.tennis.co.kr/news/articleView.html?idxno=33539">테니스코리아 스트링 소개 기사</a> 내용을 요약했습니다</small></p>
 </section>
-
-<section class="band products" id="products">
-  <h2>제품</h2>
-  <div class="list"></div>
-</section>
-
-<section class="band contact" id="contact">
-  <h2>샘플과 대리점 문의</h2>
-  <a class="tel" href="tel:0439040888">043-904-0888</a>
-  <p>(주)케이세다<br>충청북도 청주시 청원구 내수읍 은곡2길 20</p>
-</section>
+<nav class="doors" aria-label="더 보기">
+  <a class="d1" href="products.html"><h2>제품</h2><p>블레이드 시리즈 10종과 하이브리드, 미라클, 쉐도우, 돌풍</p></a>
+  <a class="d2" href="company.html"><h2>회사</h2><p>1973년부터의 연혁과 청주 공장</p></a>
+</nav>
 <footer>홈페이지 개편 시안입니다. 정식 홈페이지는 <a href="https://www.kcedar.com/">kcedar.com</a>입니다.</footer>
 </div>
 </main>
-<script src="content.js?v=1"></script>
-<script type="module" src="main.js?v=1"></script>
+<script>
+{
+  // 순위: 출처를 확인한 것만 넣으세요. 비어 있으면 화면에 아무것도 나오지 않습니다.
+  // 예) { rank: '3위', what: '평가 항목과 제품명', who: '평가한 곳, 2026년 5월', url: 'https://...' }
+  const rankings = [];
+  for (const r of rankings) { const a = document.createElement('a'); a.href = r.url; for (const [t, k] of [['b', 'rank'], ['span', 'what'], ['small', 'who']]) { const e = document.createElement(t); e.textContent = r[k]; a.append(e); } document.getElementById('rankings').append(a); }
+}
+</script>
+<script type="module" src="main.js?v=2"></script>
 </body>
 </html>
