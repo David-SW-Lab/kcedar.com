@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>케이세다 K-CEDAR | 테니스 스트링 제조</title>
+<meta name="description" content="1974년부터 스트링을 만들어 온 한국 제조사 케이세다. 테니스, 배드민턴, 스쿼시, 소프트테니스 스트링을 청주에서 생산합니다.">
+<!-- 시안 단계라 검색에 나오지 않게 막아 둠. 정식 공개 때 아래 한 줄을 지울 것 -->
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0b0f10">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="style.css?v=1">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div id="veil" aria-hidden="true"></div>
+<div id="tags" aria-hidden="true"></div>
+
+<header>
+  <a class="logo" href="#top">K-CEDAR</a>
+  <nav><a href="#string">스트링</a><a href="#factory">공정</a><a href="#break">차이</a><a href="#products">제품</a><a class="call" href="#contact">문의</a></nav>
+</header>
+
+<main id="top">
+<section class="scene" data-scene="racket">
+  <div class="step"><div class="txt">
+    <h1>라켓을 움직이는 건 줄입니다</h1>
+    <p>케이세다는 1974년부터 스트링을 만들어 온 한국 제조사입니다. 청주 공장에서 뽑은 줄이 20개국이 넘는 나라의 코트로 갑니다.</p>
+    <p class="hint">아래로 내리면 라켓이 분해됩니다</p>
+  </div></div>
+  <div class="step"><div class="txt">
+    <h2>공에 닿는 부품은 줄 하나뿐</h2>
+    <p>프레임은 힘을 받쳐 주고, 실제로 공을 잡았다 놓는 일은 세로줄과 가로줄이 합니다.</p>
+    <dl><div><dt>세로줄 (메인)</dt><dd>공을 붙잡고 미끄러졌다 돌아오며 회전을 만듭니다</dd></div><div><dt>가로줄 (크로스)</dt><dd>세로줄을 받치고, 세로줄이 움직일 길이 됩니다</dd></div></dl>
+  </div></div>
+  <div class="step"><div class="txt">
+    <h2>두 줄이 만나는 자리</h2>
+    <p>공을 칠 때마다 줄은 이 교차점에서 서로 문지릅니다. 타구감도, 회전도, 수명도 여기서 갈립니다.</p>
+  </div></div>
+</section>
+
+<section class="scene" data-scene="strand" id="string">
+  <div class="step"><div class="txt">
+    <h2>지름 1.25mm 안의 설계</h2>
+    <p>가까이 보면 줄은 단순한 실이 아닙니다. 굵기, 단면, 표면이 각각 다른 일을 합니다.</p>
+    <dl><div><dt>굵기</dt><dd>가늘수록 공을 깊게 물고, 굵을수록 오래 갑니다</dd></div><div><dt>단면</dt><dd>둥글면 부드럽고, 각이 지면 공을 긁어 줍니다</dd></div><div><dt>표면</dt><dd>매끄러울수록 줄이 빨리 제자리로 돌아옵니다</dd></div></dl>
+  </div></div>
+  <div class="step"><div class="txt">
+    <h2>단면을 골라 보세요</h2>
+    <p>케이세다는 원형부터 다각형까지 여러 단면의 폴리 스트링을 만듭니다.</p>
+    <div class="pick" role="group" aria-label="단면 선택"></div>
+    <p id="shapeText" aria-live="polite"></p>
+  </div></div>
+  <div class="step"><div class="txt">
+    <h2>미끄러졌다가, 제자리로</h2>
+    <p>공이 맞으면 세로줄이 옆으로 밀렸다가 튕기듯 돌아옵니다. 이 움직임을 스냅백이라고 하고, 톱스핀이 여기서 나옵니다.</p>
+  </div></div>
+</section>
+
+<section class="scene light" data-scene="factory" id="factory">
+  <div class="step"><div class="txt">
+    <h2>작은 알갱이에서 시작합니다</h2>
+    <p>폴리에스터 원료를 호퍼에 붓습니다. 줄의 성격은 이 배합에서 먼저 정해집니다.</p>
+  </div></div>
+  <div class="step"><div class="txt">
+    <h2>녹여서 한 가닥으로</h2>
+    <p>스크루가 원료를 녹이며 밀어냅니다. 끝에 달린 노즐 구멍의 모양이 줄의 단면이 됩니다.</p>
+  </div></div>
+  <div class="step"><div class="txt">
+    <h2>물속에서 굳힙니다</h2>
+    <p>갓 나온 줄은 무릅니다. 일정한 온도의 물을 지나며 모양과 굵기가 고정됩니다.</p>
+  </div></div>
+  <div class="step"><div class="txt">
+    <h2>당겨서 강해집니다</h2>
+    <p>뒤쪽 롤러가 앞쪽보다 빨리 돕니다. 열을 받은 줄이 늘어나며 가늘어지고, 분자가 한 방향으로 서면서 질겨집니다.</p>
+  </div></div>
+  <div class="step"><div class="txt">
+    <h2>200m 릴에 감으면 완성</h2>
+    <p>고른 장력으로 감은 줄이 스트링 머신으로, 그리고 라켓으로 갑니다.</p>
+    <p class="note">폴리 단선 스트링의 일반적인 공정을 3D로 재현한 장면입니다.</p>
+  </div></div>
+</section>
+
+<section class="scene" data-scene="break" id="break">
+  <div class="step"><div class="txt">
+    <h2>줄은 결국 끊어집니다</h2>
+    <p>중요한 건 어느 줄이 먼저 끊어지느냐입니다. 치는 동안 세로줄은 가로줄 위를 수천 번 오가며 깎입니다.</p>
+  </div></div>
+  <div class="step"><div class="txt">
+    <h2>흔히는 세로줄이 먼저</h2>
+    <p>공을 잡아 주던 세로줄에 홈이 파이고, 그 자리가 끊어집니다. 가장 많이 일하는 줄이 먼저 무너지는 셈입니다.</p>
+  </div></div>
+  <div class="step"><div class="txt">
+    <h2>케이세다는 가로줄이 먼저</h2>
+    <p>세로줄이 끝까지 버팁니다. 회전과 타구감을 만드는 줄이 마지막까지 제 일을 한다는 뜻입니다.</p>
+    <p class="note">케이세다의 자사 제품 설명입니다. 라켓, 장력, 치는 방식에 따라 달라질 수 있습니다.</p>
+  </div></div>
+</section>
+
+<section class="scene" data-scene="final">
+  <div class="step"><div class="txt">
+    <h2>다시, 한 자루로</h2>
+    <p>원료에서 릴까지, 릴에서 라켓까지. 한 줄을 끝까지 만드는 회사의 스트링입니다.</p>
+    <p><a class="btn" href="#products">제품 보기</a></p>
+  </div></div>
+</section>
+
+<div class="page">
+<section class="band proof">
+  <h2>숫자로 보는 케이세다</h2>
+  <div class="nums">
+    <div><b>1974</b><span>스트링 생산을 시작한 해</span></div>
+    <div><b>20<small>개국+</small></b><span>수출하는 나라</span></div>
+    <div><b>4<small>종목</small></b><span>테니스, 배드민턴, 스쿼시, 소프트테니스</span></div>
+  </div>
+  <div id="rankings"></div>
+  <figure><blockquote>높은 텐션 유지력과 내구성을 가지고 있다.</blockquote><figcaption>BLADE M-1 소개, <a href="https://www.tennis.co.kr/news/articleView.html?idxno=32134">테니스코리아</a></figcaption></figure>
+</section>
+
+<section class="band products" id="products">
+  <h2>제품</h2>
+  <div class="list"></div>
+</section>
+
+<section class="band contact" id="contact">
+  <h2>샘플과 대리점 문의</h2>
+  <a class="tel" href="tel:0439040888">043-904-0888</a>
+  <p>(주)케이세다<br>충청북도 청주시 청원구 내수읍 은곡2길 20</p>
+</section>
+<footer>홈페이지 개편 시안입니다. 정식 홈페이지는 <a href="https://www.kcedar.com/">kcedar.com</a>입니다.</footer>
+</div>
+</main>
+<script src="content.js?v=1"></script>
+<script type="module" src="main.js?v=1"></script>
+</body>
+</html>
