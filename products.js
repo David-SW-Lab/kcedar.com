@@ -12,7 +12,8 @@ const bar = $('.swatches');
 products.forEach((p, i) => { const b = el('button'); b.type = 'button'; const c = el('i'); c.style.borderColor = p.color; b.append(c, p.name); b.onclick = () => choose(i); bar.append(b); });
 function choose(i, first) {
   if (i === now) return; now = i; const p = products[i];
-  $('#pName').textContent = p.name; $('#pText').textContent = p.text; $('#pSpec').replaceChildren(...spec(rows(p)).children); $('#stage').style.setProperty('--bg', p.bg);
+  $('#pName').textContent = p.name; $('#pText').textContent = p.text; $('#pSpec').replaceChildren(...spec(rows(p)).children);
+  const buy = el('div'), link = el('a', '', '네이버 쇼핑에서 찾기'), dd = el('dd'); link.href = 'https://search.shopping.naver.com/search/all?query=' + encodeURIComponent('케이세다 ' + p.ko); link.target = '_blank'; link.rel = 'noopener'; dd.append(link); buy.append(el('dt', '', '구매'), dd); $('#pSpec').append(buy); $('#stage').style.setProperty('--bg', p.bg);
   [...bar.children].forEach((b, k) => b.setAttribute('aria-pressed', k === i));
   const b = bar.children[i]; bar.scrollTo({ left: b.offsetLeft - bar.clientWidth / 2 + b.offsetWidth / 2, behavior: first || calm ? 'auto' : 'smooth' });
   if (!first) history.replaceState(null, '', '#' + p.id); show(p);
